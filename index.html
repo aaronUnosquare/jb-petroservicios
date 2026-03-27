@@ -1,0 +1,933 @@
+<!doctype html>
+<html class="dark" lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>JB Petroservicios Industrial Landing Page</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;family=Montserrat:wght@700;800;900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#bf3a2b",
+              "industrial-red": "#C0392B",
+              "background-light": "#f8f6f6",
+              "background-dark": "#1f1413",
+              "industrial-amber": "#F1C40F",
+              charcoal: "#2C3E50",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+              montserrat: ["Montserrat", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              "2xl": "1rem",
+              "3xl": "1.5rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style type="text/tailwindcss">
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      .gear-pattern {
+        background-color: transparent;
+        background-image:
+          radial-gradient(rgba(192, 57, 43, 0.2) 1px, transparent 1px),
+          radial-gradient(rgba(192, 57, 43, 0.2) 1px, transparent 1px);
+        background-size: 15px 15px;
+        background-position:
+          0 0,
+          7.5px 7.5px;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-gray-100 transition-colors duration-300"
+  >
+    <header
+      class="sticky top-0 z-50 w-full bg-background-dark/95 border-b border-white/10 backdrop-blur-md"
+    >
+      <div
+        class="max-w-[1280px] mx-auto px-6 h-20 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-3">
+          <div class="size-10 text-primary">
+            <svg
+              fill="currentColor"
+              viewBox="0 0 48 48"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z"
+              ></path>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <h2
+              class="text-white text-xl font-black leading-none tracking-tight"
+            >
+              JB PETROSERVICIOS
+            </h2>
+            <span
+              class="text-primary text-[10px] font-bold tracking-[0.2em] uppercase"
+              >Del Sur</span
+            >
+          </div>
+        </div>
+        <nav class="hidden md:flex items-center gap-10">
+          <a
+            class="text-gray-300 hover:text-primary text-sm font-semibold transition-colors uppercase tracking-wider"
+            href="#nosotros"
+            >Nosotros</a
+          >
+          <a
+            class="text-gray-300 hover:text-primary text-sm font-semibold transition-colors uppercase tracking-wider"
+            href="#servicios"
+            >Servicios</a
+          >
+          <a
+            class="text-gray-300 hover:text-primary text-sm font-semibold transition-colors uppercase tracking-wider"
+            href="#valores"
+            >Valores</a
+          >
+          <a
+            class="text-gray-300 hover:text-primary text-sm font-semibold transition-colors uppercase tracking-wider"
+            href="#clientes"
+            >Clientes</a
+          >
+        </nav>
+        <div class="flex items-center gap-4">
+          <button
+            class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded font-bold text-sm transition-all shadow-lg shadow-primary/20 uppercase tracking-wide"
+          >
+            Contact
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section
+        class="relative w-full h-[85vh] flex items-center overflow-hidden"
+      >
+        <div
+          class="absolute inset-0 bg-cover bg-center"
+          style="
+            background-image:
+              linear-gradient(
+                to right,
+                rgba(31, 20, 19, 0.95) 30%,
+                rgba(31, 20, 19, 0.4) 100%
+              ),
+              url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuALWUDwt4rdOXi2ieoLcZPzlvxJceh-jolDAc487YaROPUChXgkFVjXy2XmJ5xDqVTOWuLmhGDdj1uik-Z7NmzXhX4QlFtaC6veZ5SPKM7MfnbPnnqQymivtyPJ-Tib7Xo4_FNJiTa8BBAv3Sqi-fnfgOMZW0Sx0i4bHCaxKO34yEz5DAMM8yx8pR83hfBSEYDlXjvc2yYTLTQAmRDvrVdBJMBGy-jBdfdqGv0s3lEbFeJerQ23JMauOOuo_HalZf8z0LO4dqS_qcsy&quot;);
+          "
+        ></div>
+        <div class="relative max-w-[1280px] mx-auto px-6 w-full">
+          <div class="max-w-2xl space-y-8">
+            <div class="inline-block border-l-4 border-primary pl-4">
+              <span
+                class="text-primary font-bold uppercase tracking-[0.3em] text-sm"
+                >Ingeniería &amp; Mantenimiento</span
+              >
+            </div>
+            <h1
+              class="text-white text-5xl md:text-7xl font-black leading-[1.1] tracking-tight"
+            >
+              Soluciones Integrales para la Industria Energética
+            </h1>
+            <p
+              class="text-gray-300 text-lg md:text-xl font-normal max-w-xl leading-relaxed"
+            >
+              Ingeniería y mantenimiento especializado desde Villahermosa,
+              Tabasco. Operamos infraestructura crítica con los más altos
+              estándares de seguridad mundial.
+            </p>
+            <div class="flex flex-wrap gap-4 pt-4">
+              <button
+                class="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded font-black text-lg transition-all flex items-center gap-2 group shadow-xl shadow-primary/30"
+              >
+                Cotizar Proyecto
+                <span
+                  class="material-symbols-outlined transition-transform group-hover:translate-x-1"
+                  >arrow_forward</span
+                >
+              </button>
+              <button
+                class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 text-white px-8 py-4 rounded font-black text-lg transition-all"
+              >
+                Servicios
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="py-32 bg-background-light dark:bg-background-dark overflow-hidden"
+        id="nosotros"
+      >
+        <div
+          class="max-w-[1140px] mx-auto px-6 grid md:grid-cols-2 gap-8 lg:gap-12 items-center"
+        >
+          <div class="relative">
+            <div class="relative w-full max-w-[480px] mx-auto md:mx-0">
+              <div
+                class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white/10 w-[85%] h-[550px] relative z-0 bg-charcoal"
+              >
+                <img
+                  alt="Industrial Facility"
+                  class="w-full h-full object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuALWUDwt4rdOXi2ieoLcZPzlvxJceh-jolDAc487YaROPUChXgkFVjXy2XmJ5xDqVTOWuLmhGDdj1uik-Z7NmzXhX4QlFtaC6veZ5SPKM7MfnbPnnqQymivtyPJ-Tib7Xo4_FNJiTa8BBAv3Sqi-fnfgOMZW0Sx0i4bHCaxKO34yEz5DAMM8yx8pR83hfBSEYDlXjvc2yYTLTQAmRDvrVdBJMBGy-jBdfdqGv0s3lEbFeJerQ23JMauOOuo_HalZf8z0LO4dqS_qcsy"
+                />
+              </div>
+              <div
+                class="absolute top-1/2 -translate-y-1/2 left-[30%] w-[65%] h-[350px] z-20"
+              >
+                <div
+                  class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white/10 h-full bg-charcoal"
+                >
+                  <img
+                    alt="Engineers on Site"
+                    class="w-full h-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCApd9GkDuGxZynj98GB1d4HkiXcStE6UAg0zAqFQ77bmOyJ4dkcS-UxZjmK6OpKW8fQGpnIwgZ2-JVqpA6T4xA7IaY4WbuJ9perZZH37_woTS6LmBCWi031sc2HvCU9zTfmTOTEYoetw8iebj9aO8PXNGUsyb5eSU2WVmagjAM_SvbjAVDBGGuXwCxfodmFJeD02Ug6iLy3UDdtw_qfOzSizn6l54LtON7qVjc01JWN_WAQX000FSsJaFB1ECUwnm8kWn93EP0RMoN"
+                  />
+                </div>
+              </div>
+              <div class="absolute top-0 right-[5%] -translate-y-8 z-30">
+                <div
+                  class="relative size-40 md:size-44 rounded-full border-[10px] border-industrial-red bg-white shadow-[0_20px_50px_rgba(192,57,43,0.4)] flex flex-col items-center justify-center p-6 text-center transform hover:scale-105 transition-transform duration-500 overflow-hidden"
+                >
+                  <div class="absolute inset-0 gear-pattern opacity-10"></div>
+                  <div class="relative z-10">
+                    <span
+                      class="text-industrial-red font-montserrat font-black text-4xl leading-none block"
+                      >15+</span
+                    >
+                    <div
+                      class="h-1 w-12 bg-industrial-red/20 mx-auto my-2"
+                    ></div>
+                    <span
+                      class="text-charcoal font-montserrat font-black text-[10px] uppercase tracking-tighter leading-tight block"
+                    >
+                      Años de<br />Experiencia
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="absolute -bottom-6 left-0 z-30">
+                <div
+                  class="bg-white px-5 py-3 rounded-xl shadow-[0_15px_30px_rgba(0,0,0,0.1)] border-l-8 border-industrial-amber flex items-center gap-3 transform hover:-translate-y-1 transition-transform"
+                >
+                  <div
+                    class="size-8 rounded-lg bg-industrial-amber flex items-center justify-center text-white shrink-0 shadow-inner"
+                  >
+                    <span class="material-symbols-outlined text-sm font-black"
+                      >done_all</span
+                    >
+                  </div>
+                  <div class="flex flex-col">
+                    <span
+                      class="text-gray-900 font-montserrat font-black text-xl leading-none"
+                      >100%</span
+                    >
+                    <span
+                      class="text-gray-500 font-montserrat font-bold text-[9px] uppercase tracking-[0.1em] flex items-center gap-1"
+                    >
+                      Calidad Certificada
+                      <span
+                        class="text-industrial-amber material-symbols-outlined text-[10px] fill-1"
+                        >check_circle</span
+                      >
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="space-y-6 lg:pl-4">
+            <div class="space-y-4">
+              <div
+                class="inline-flex items-center gap-2 bg-industrial-amber/10 text-industrial-amber px-4 py-1.5 rounded-full border border-industrial-amber/20"
+              >
+                <span class="material-symbols-outlined text-sm"
+                  >engineering</span
+                >
+                <span
+                  class="text-[10px] font-black uppercase tracking-widest font-montserrat"
+                  >Nosotros</span
+                >
+              </div>
+              <h2
+                class="text-gray-900 dark:text-white text-3xl lg:text-4xl font-black leading-tight tracking-tight font-montserrat"
+              >
+                Líderes en el
+                <span class="text-industrial-amber">Sector Energético</span> del
+                Sureste
+              </h2>
+              <p
+                class="text-gray-600 dark:text-gray-400 text-base leading-relaxed max-w-lg"
+              >
+                JB Petroservicios del Sur provee soporte técnico de clase
+                mundial a la creciente demanda petrolera en el Golfo de México
+                desde nuestra base en Villahermosa.
+              </p>
+            </div>
+            <div class="space-y-3">
+              <div
+                class="flex items-center gap-4 p-4 bg-white dark:bg-charcoal/5 rounded-xl shadow-lg shadow-black/5 group hover:shadow-xl transition-all border border-gray-100 dark:border-white/5"
+              >
+                <div
+                  class="size-12 rounded-xl bg-industrial-amber/10 flex items-center justify-center flex-shrink-0"
+                >
+                  <span
+                    class="material-symbols-outlined text-industrial-amber text-2xl"
+                    >rocket_launch</span
+                  >
+                </div>
+                <div>
+                  <h3
+                    class="text-gray-900 dark:text-white font-montserrat font-bold text-lg leading-tight"
+                  >
+                    Misión
+                  </h3>
+                  <p
+                    class="text-gray-600 dark:text-gray-400 text-xs leading-tight mt-1"
+                  >
+                    Soluciones de ingeniería con los más altos estándares de
+                    calidad y ética.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="flex items-center gap-4 p-4 bg-white dark:bg-charcoal/5 rounded-xl shadow-lg shadow-black/5 group hover:shadow-xl transition-all border border-gray-100 dark:border-white/5"
+              >
+                <div
+                  class="size-12 rounded-xl bg-industrial-amber/10 flex items-center justify-center flex-shrink-0"
+                >
+                  <span
+                    class="material-symbols-outlined text-industrial-amber text-2xl"
+                    >visibility</span
+                  >
+                </div>
+                <div>
+                  <h3
+                    class="text-gray-900 dark:text-white font-montserrat font-bold text-lg leading-tight"
+                  >
+                    Visión
+                  </h3>
+                  <p
+                    class="text-gray-600 dark:text-gray-400 text-xs leading-tight mt-1"
+                  >
+                    Referente regional en mantenimiento y transporte de
+                    hidrocarburos.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="pt-2">
+              <button
+                class="inline-flex items-center gap-3 bg-industrial-red hover:bg-industrial-red/90 text-white px-7 py-3.5 rounded-xl font-montserrat font-black text-base transition-all shadow-xl shadow-industrial-red/20 group"
+              >
+                Saber Más
+                <span
+                  class="material-symbols-outlined transition-transform group-hover:translate-x-1"
+                  >arrow_right_alt</span
+                >
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="py-20 bg-gray-100 dark:bg-[#121212] border-y border-white/5"
+        id="valores"
+      >
+        <div class="max-w-[1280px] mx-auto px-6 text-center mb-16">
+          <h2
+            class="text-gray-900 dark:text-white text-3xl font-montserrat font-black tracking-tight uppercase"
+          >
+            Nuestros Valores Industriales
+          </h2>
+          <div class="w-20 h-1 bg-primary mx-auto mt-4"></div>
+        </div>
+        <div
+          class="max-w-[1280px] mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"
+        >
+          <div
+            class="flex flex-col items-center p-8 bg-white dark:bg-[#1a1514] rounded border-b-4 border-industrial-amber shadow-lg group hover:-translate-y-2 transition-transform"
+          >
+            <span
+              class="material-symbols-outlined text-industrial-amber text-5xl mb-6"
+              >verified_user</span
+            >
+            <h3
+              class="text-gray-900 dark:text-white text-xl font-montserrat font-bold mb-3"
+            >
+              Calidad
+            </h3>
+            <p class="text-gray-600 dark:text-gray-400 text-sm text-center">
+              Certificaciones internacionales y procesos auditados
+              rigurosamente.
+            </p>
+          </div>
+          <div
+            class="flex flex-col items-center p-8 bg-white dark:bg-[#1a1514] rounded border-b-4 border-industrial-amber shadow-lg group hover:-translate-y-2 transition-transform"
+          >
+            <span
+              class="material-symbols-outlined text-industrial-amber text-5xl mb-6"
+              >health_and_safety</span
+            >
+            <h3
+              class="text-gray-900 dark:text-white text-xl font-montserrat font-bold mb-3"
+            >
+              Seguridad
+            </h3>
+            <p class="text-gray-600 dark:text-gray-400 text-sm text-center">
+              Prioridad absoluta en HSE y protocolo Cero Accidentes.
+            </p>
+          </div>
+          <div
+            class="flex flex-col items-center p-8 bg-white dark:bg-[#1a1514] rounded border-b-4 border-industrial-amber shadow-lg group hover:-translate-y-2 transition-transform"
+          >
+            <span
+              class="material-symbols-outlined text-industrial-amber text-5xl mb-6"
+              >balance</span
+            >
+            <h3
+              class="text-gray-900 dark:text-white text-xl font-montserrat font-bold mb-3"
+            >
+              Ética
+            </h3>
+            <p class="text-gray-600 dark:text-gray-400 text-sm text-center">
+              Transparencia total e integridad en cada negociación corporativa.
+            </p>
+          </div>
+          <div
+            class="flex flex-col items-center p-8 bg-white dark:bg-[#1a1514] rounded border-b-4 border-industrial-amber shadow-lg group hover:-translate-y-2 transition-transform"
+          >
+            <span
+              class="material-symbols-outlined text-industrial-amber text-5xl mb-6"
+              >precision_manufacturing</span
+            >
+            <h3
+              class="text-gray-900 dark:text-white text-xl font-montserrat font-bold mb-3"
+            >
+              Innovación
+            </h3>
+            <p class="text-gray-600 dark:text-gray-400 text-sm text-center">
+              Adopción de tecnologías disruptivas para la eficiencia operativa.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section
+        class="py-24 bg-background-light dark:bg-background-dark overflow-hidden"
+        id="servicios"
+      >
+        <div
+          class="max-w-[1280px] mx-auto px-6 mb-12 flex justify-between items-end"
+        >
+          <div class="max-w-xl">
+            <h2
+              class="text-gray-900 dark:text-white text-4xl font-montserrat font-black tracking-tight"
+            >
+              Servicios Especializados
+            </h2>
+            <p class="text-gray-600 dark:text-gray-400 mt-4 italic">
+              Capacidad técnica certificada para infraestructuras críticas.
+            </p>
+          </div>
+          <div class="flex gap-2">
+            <button
+              class="size-12 rounded-full border border-gray-300 dark:border-white/10 flex items-center justify-center hover:bg-primary hover:text-white transition-all"
+            >
+              <span class="material-symbols-outlined">chevron_left</span>
+            </button>
+            <button
+              class="size-12 rounded-full border border-gray-300 dark:border-white/10 flex items-center justify-center hover:bg-primary hover:text-white transition-all"
+            >
+              <span class="material-symbols-outlined">chevron_right</span>
+            </button>
+          </div>
+        </div>
+        <div
+          class="flex overflow-x-auto gap-6 px-6 pb-8 hide-scrollbar snap-x snap-mandatory max-w-[1400px] mx-auto"
+        >
+          <div
+            class="min-w-[320px] max-w-[320px] md:min-w-[400px] md:max-w-[400px] bg-white dark:bg-charcoal/10 rounded-xl overflow-hidden shadow-xl border border-gray-200 dark:border-white/5 snap-center group"
+          >
+            <div class="relative h-60 overflow-hidden">
+              <img
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfmX42OghAPAu4eyGz1UBIwWUQlGWofIIjcraX6wX90rRMQSjGrGyE-s_XgDeMsBLHMxsfvAQTXJIBS_UAIF-a0vD3K85vIkYAD8GnBqVTBWXWn3Pf34aeWbJFecdfMNPS89TLtS_wLFOc2JfL0cznUisgYAwV524oBlSDYtBz4gvU9Tgf4nXZTumPbJatl74qor4Nw6Vvcs_eJb6cUsIVkeDwPrMFOMADCPp6CsJKfutrGnUrxOvGUdRy3kkejQMzfEl9S1MxVHNM"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-background-dark to-transparent opacity-60"
+              ></div>
+            </div>
+            <div class="p-8">
+              <h3
+                class="text-gray-900 dark:text-white text-xl font-montserrat font-bold mb-3"
+              >
+                Mantenimiento Industrial
+              </h3>
+              <p
+                class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6"
+              >
+                Programas preventivos y correctivos para plantas de
+                procesamiento y terminales de almacenamiento.
+              </p>
+              <a
+                class="text-primary font-bold text-sm uppercase tracking-widest flex items-center gap-2 hover:gap-4 transition-all"
+                href="#"
+              >
+                Saber más
+                <span class="material-symbols-outlined text-sm">east</span>
+              </a>
+            </div>
+          </div>
+          <div
+            class="min-w-[320px] max-w-[320px] md:min-w-[400px] md:max-w-[400px] bg-white dark:bg-charcoal/10 rounded-xl overflow-hidden shadow-xl border border-gray-200 dark:border-white/5 snap-center group"
+          >
+            <div class="relative h-60 overflow-hidden">
+              <img
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZonDQtne-2Rum_Tm6lezGHNvJk4Fxdj5QDiGIWUEtSt3DwGJRL0rYMT1XoDN1w4xp0n9_J92pNrn55iykGQX6wiuBd8nPKtdXJj7tYNKiCiyet1lBRm6gGMigbkkG4lxF9TMp23-hgRCyoltiSM6sRO9d3C9O8v60DmPWz9274ud47qjMxhMNfJsbBm06D9qjzuyc5yTwy9Seg2g5epn_CoPNAjo5eC04siHn8EGg6ylNwHq_OVMzaT9UHArmBJYhfuG1UF78hehZ"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-background-dark to-transparent opacity-60"
+              ></div>
+            </div>
+            <div class="p-8">
+              <h3
+                class="text-gray-900 dark:text-white text-xl font-montserrat font-bold mb-3"
+              >
+                Obras de Gas y Petróleo
+              </h3>
+              <p
+                class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6"
+              >
+                Construcción y rehabilitación de infraestructura de transporte
+                para hidrocarburos gaseosos y líquidos.
+              </p>
+              <a
+                class="text-primary font-bold text-sm uppercase tracking-widest flex items-center gap-2 hover:gap-4 transition-all"
+                href="#"
+              >
+                Saber más
+                <span class="material-symbols-outlined text-sm">east</span>
+              </a>
+            </div>
+          </div>
+          <div
+            class="min-w-[320px] max-w-[320px] md:min-w-[400px] md:max-w-[400px] bg-white dark:bg-charcoal/10 rounded-xl overflow-hidden shadow-xl border border-gray-200 dark:border-white/5 snap-center group"
+          >
+            <div class="relative h-60 overflow-hidden">
+              <img
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb576zL9WHm58SyiLf6oIZyOlisecbt-UyZPtTxXi_DQf3p3IQaApRofLStyqcYfT3Gwsgz_JUptaiiwMfDVfB0RmKrcQjmlTDPmfwrWGc5zyuTu-GhirFF6l6h17-PGldgz17C0HDTuDQADdhKGLOkjj-whf1zJD938OmMcfEG3XR5uUdRXaB45kvAZLSti9TIMxwltoODxzGViiY6XMatdlFQiyZdpY-5zP_hkCy8B0TDsU_7L_BX0Q4JqRWu08JKxyhTuVbcz9n"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-background-dark to-transparent opacity-60"
+              ></div>
+            </div>
+            <div class="p-8">
+              <h3
+                class="text-gray-900 dark:text-white text-xl font-montserrat font-bold mb-3"
+              >
+                Fabricación Estructural
+              </h3>
+              <p
+                class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6"
+              >
+                Diseño y manufactura de estructuras de acero pesado para
+                plataformas y bases industriales.
+              </p>
+              <a
+                class="text-primary font-bold text-sm uppercase tracking-widest flex items-center gap-2 hover:gap-4 transition-all"
+                href="#"
+              >
+                Saber más
+                <span class="material-symbols-outlined text-sm">east</span>
+              </a>
+            </div>
+          </div>
+          <div
+            class="min-w-[320px] max-w-[320px] md:min-w-[400px] md:max-w-[400px] bg-white dark:bg-charcoal/10 rounded-xl overflow-hidden shadow-xl border border-gray-200 dark:border-white/5 snap-center group"
+          >
+            <div class="relative h-60 overflow-hidden">
+              <img
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkNzDT7_zeu0aLWdmFVGD-ZvkHYoPbWbmfl9DFS9UUQIs7A9kNa4tcNVIT29ETpW_DU_uZWheuGbzjp5PDwjbbZSpDjh_x8z88CHLrzbm4hBZs86_hvRhzUBurOeMesFIKrZMq2b4tRw55xAStro5ch8ys9cgv3FHA1-ew-gcafYvfvLAp2EkI6tZ6cfrjDRSaO0kG1Bk7XoVrzEJrmzUQW8CGuGHXm1ddRDHbTEciMYiOmq0O4LFqlxeEB8UiqIgQVs2b-VU1WlLR"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-background-dark to-transparent opacity-60"
+              ></div>
+            </div>
+            <div class="p-8">
+              <h3
+                class="text-gray-900 dark:text-white text-xl font-montserrat font-bold mb-3"
+              >
+                Instrumentación
+              </h3>
+              <p
+                class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6"
+              >
+                Sistemas de control, automatización de procesos y calibración de
+                instrumentos críticos.
+              </p>
+              <a
+                class="text-primary font-bold text-sm uppercase tracking-widest flex items-center gap-2 hover:gap-4 transition-all"
+                href="#"
+              >
+                Saber más
+                <span class="material-symbols-outlined text-sm">east</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="py-24 bg-[#171212] relative overflow-hidden">
+        <div
+          class="absolute top-0 right-0 w-1/3 h-full opacity-5 pointer-events-none"
+        >
+          <svg
+            class="w-full h-full"
+            fill="none"
+            viewBox="0 0 100 100"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle
+              cx="100"
+              cy="50"
+              r="50"
+              stroke="white"
+              stroke-width="0.5"
+            ></circle>
+            <circle
+              cx="100"
+              cy="50"
+              r="40"
+              stroke="white"
+              stroke-width="0.5"
+            ></circle>
+            <circle
+              cx="100"
+              cy="50"
+              r="30"
+              stroke="white"
+              stroke-width="0.5"
+            ></circle>
+          </svg>
+        </div>
+        <div class="max-w-[1280px] mx-auto px-6 grid lg:grid-cols-3 gap-12">
+          <div class="flex gap-6 items-start">
+            <div
+              class="size-16 rounded flex-shrink-0 bg-primary/20 flex items-center justify-center border border-primary/30"
+            >
+              <span class="material-symbols-outlined text-primary text-3xl"
+                >task_alt</span
+              >
+            </div>
+            <div>
+              <h4 class="text-white text-xl font-montserrat font-bold mb-2">
+                Cumplimiento Normativo
+              </h4>
+              <p class="text-gray-400 text-sm">
+                Operamos bajo estrictas normas de SEMARNAT, ASEA y estándares
+                internacionales ISO.
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-6 items-start">
+            <div
+              class="size-16 rounded flex-shrink-0 bg-primary/20 flex items-center justify-center border border-primary/30"
+            >
+              <span class="material-symbols-outlined text-primary text-3xl"
+                >engineering</span
+              >
+            </div>
+            <div>
+              <h4 class="text-white text-xl font-montserrat font-bold mb-2">
+                Personal Calificado
+              </h4>
+              <p class="text-gray-400 text-sm">
+                Ingenieros y técnicos certificados con amplia experiencia en
+                campo petrolero.
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-6 items-start">
+            <div
+              class="size-16 rounded flex-shrink-0 bg-primary/20 flex items-center justify-center border border-primary/30"
+            >
+              <span class="material-symbols-outlined text-primary text-3xl"
+                >emergency_home</span
+              >
+            </div>
+            <div>
+              <h4 class="text-white text-xl font-montserrat font-bold mb-2">
+                Respuesta 24/7
+              </h4>
+              <p class="text-gray-400 text-sm">
+                Soporte técnico y atención de emergencias industriales en tiempo
+                real.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="py-16 bg-white dark:bg-background-dark/50" id="clientes">
+        <div class="max-w-[1280px] mx-auto px-6">
+          <p
+            class="text-center text-gray-400 text-xs font-montserrat font-bold uppercase tracking-[0.4em] mb-12"
+          >
+            Confían en nosotros
+          </p>
+          <div
+            class="flex flex-wrap justify-center items-center gap-12 md:gap-24 opacity-50 grayscale hover:grayscale-0 transition-all duration-700"
+          >
+            <div
+              class="text-gray-900 dark:text-white font-black text-2xl font-montserrat"
+            >
+              TECHNOVA
+            </div>
+            <div
+              class="text-gray-900 dark:text-white font-black text-2xl italic font-montserrat"
+            >
+              ATO
+            </div>
+            <div
+              class="text-gray-900 dark:text-white font-black text-2xl font-montserrat"
+            >
+              ENERGYCORP
+            </div>
+            <div
+              class="text-gray-900 dark:text-white font-black text-2xl tracking-tighter font-montserrat"
+            >
+              MEXOIL
+            </div>
+            <div
+              class="text-gray-900 dark:text-white font-black text-2xl font-montserrat"
+            >
+              PETROLINK
+            </div>
+          </div>
+        </div>
+      </section>
+      <footer
+        class="bg-background-dark text-white pt-24 pb-12 border-t border-white/5"
+      >
+        <div
+          class="max-w-[1280px] mx-auto px-6 grid lg:grid-cols-2 gap-20 mb-20"
+        >
+          <div class="space-y-12">
+            <div class="space-y-6">
+              <h2 class="text-4xl font-montserrat font-black tracking-tight">
+                Contacto Directo
+              </h2>
+              <div class="space-y-4">
+                <div class="flex items-center gap-4 group">
+                  <div
+                    class="size-10 rounded-full bg-white/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all"
+                  >
+                    <span class="material-symbols-outlined text-sm">call</span>
+                  </div>
+                  <span class="text-lg font-medium text-gray-300"
+                    >220-537-5961</span
+                  >
+                </div>
+                <div class="flex items-center gap-4 group">
+                  <div
+                    class="size-10 rounded-full bg-white/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all"
+                  >
+                    <span class="material-symbols-outlined text-sm">mail</span>
+                  </div>
+                  <span class="text-lg font-medium text-gray-300"
+                    >contacto@jbpetroservicios.com</span
+                  >
+                </div>
+                <div class="flex items-start gap-4 group">
+                  <div
+                    class="size-10 rounded-full bg-white/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all flex-shrink-0 mt-1"
+                  >
+                    <span class="material-symbols-outlined text-sm"
+                      >location_on</span
+                    >
+                  </div>
+                  <span class="text-lg font-medium text-gray-300"
+                    >Parque Industrial Tabasco Business Center,<br />Villahermosa,
+                    Tabasco, México.</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div
+              class="w-full h-72 bg-white/5 rounded-xl overflow-hidden grayscale contrast-125 border border-white/10 relative"
+            >
+              <iframe
+                allowfullscreen=""
+                frameborder="0"
+                height="100%"
+                src="https://www.google.com/maps/embed/v1/place?q=Villahermosa,Tabasco&amp;key=YOUR_API_KEY"
+                style="border: 0"
+                width="100%"
+              ></iframe>
+              <div
+                class="absolute inset-0 bg-[#121212]/80 flex items-center justify-center text-gray-500 pointer-events-none"
+              >
+                <div class="text-center">
+                  <span class="material-symbols-outlined text-4xl mb-2"
+                    >map</span
+                  >
+                  <p class="text-sm">Ubicación Estratégica en el Sureste</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="bg-charcoal/20 p-10 rounded-2xl border border-white/5 backdrop-blur-sm"
+          >
+            <h3 class="text-2xl font-montserrat font-bold mb-8">
+              Solicitar Cotización
+            </h3>
+            <form class="space-y-6">
+              <div class="grid grid-cols-2 gap-6">
+                <div class="space-y-2">
+                  <label
+                    class="text-xs font-montserrat font-bold uppercase tracking-widest text-gray-400"
+                    >Nombre</label
+                  >
+                  <input
+                    class="w-full bg-white/5 border border-white/10 rounded px-4 py-3 text-sm focus:border-primary focus:ring-0 transition-all outline-none"
+                    placeholder="Tu nombre"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-2">
+                  <label
+                    class="text-xs font-montserrat font-bold uppercase tracking-widest text-gray-400"
+                    >Empresa</label
+                  >
+                  <input
+                    class="w-full bg-white/5 border border-white/10 rounded px-4 py-3 text-sm focus:border-primary focus:ring-0 transition-all outline-none"
+                    placeholder="Empresa S.A."
+                    type="text"
+                  />
+                </div>
+              </div>
+              <div class="space-y-2">
+                <label
+                  class="text-xs font-montserrat font-bold uppercase tracking-widest text-gray-400"
+                  >Email Corporativo</label
+                >
+                <input
+                  class="w-full bg-white/5 border border-white/10 rounded px-4 py-3 text-sm focus:border-primary focus:ring-0 transition-all outline-none"
+                  placeholder="email@empresa.com"
+                  type="email"
+                />
+              </div>
+              <div class="space-y-2">
+                <label
+                  class="text-xs font-montserrat font-bold uppercase tracking-widest text-gray-400"
+                  >Tipo de Servicio</label
+                >
+                <select
+                  class="w-full bg-white/5 border border-white/10 rounded px-4 py-3 text-sm focus:border-primary focus:ring-0 transition-all outline-none appearance-none"
+                >
+                  <option>Mantenimiento Industrial</option>
+                  <option>Obras de Gas y Petróleo</option>
+                  <option>Fabricación Estructural</option>
+                  <option>Otros</option>
+                </select>
+              </div>
+              <div class="space-y-2">
+                <label
+                  class="text-xs font-montserrat font-bold uppercase tracking-widest text-gray-400"
+                  >Descripción del Proyecto</label
+                >
+                <textarea
+                  class="w-full bg-white/5 border border-white/10 rounded px-4 py-3 text-sm focus:border-primary focus:ring-0 transition-all outline-none"
+                  placeholder="Breve descripción de sus requerimientos..."
+                  rows="4"
+                ></textarea>
+              </div>
+              <button
+                class="w-full bg-primary hover:bg-primary/90 text-white py-4 rounded font-montserrat font-black text-lg shadow-lg shadow-primary/20 transition-all uppercase tracking-widest"
+              >
+                Enviar Solicitud
+              </button>
+            </form>
+          </div>
+        </div>
+        <div
+          class="max-w-[1280px] mx-auto px-6 pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6"
+        >
+          <div class="flex items-center gap-4">
+            <div class="size-8 text-primary">
+              <svg
+                fill="currentColor"
+                viewBox="0 0 48 48"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z"
+                ></path>
+              </svg>
+            </div>
+            <span class="text-gray-500 text-sm"
+              >© 2024 JB Petroservicios del Sur. Todos los derechos
+              reservados.</span
+            >
+          </div>
+          <div class="flex items-center gap-8">
+            <span
+              class="text-gray-400 font-mono text-xs uppercase tracking-widest"
+              >RFC: JPS240607IU3</span
+            >
+            <div class="flex gap-4">
+              <a
+                class="text-gray-500 hover:text-white transition-colors"
+                href="#"
+                ><span class="material-symbols-outlined text-xl">share</span></a
+              >
+              <a
+                class="text-gray-500 hover:text-white transition-colors"
+                href="#"
+                ><span class="material-symbols-outlined text-xl"
+                  >verified</span
+                ></a
+              >
+            </div>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>
